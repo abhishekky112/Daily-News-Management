@@ -1,0 +1,50 @@
+.container-fluid{
+    max-width:1400px;
+}
+
+.dashboard-section{
+    background:#f8f9fa;
+    border-top:2px solid #d0d7de;
+    border-bottom:2px solid #d0d7de;
+    padding:10px 0;
+}
+
+.card{
+    border:1px solid #dee2e6;
+    border-radius:10px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.card-header{
+    padding:14px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table th,
+.table td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.pagination{
+    justify-content:center;
+    margin-top:20px;
+}
+
+.dashboard-card{
+
+    border-radius:15px;
+
+    border:1px solid #dee2e6;
+
+    background:#ffffff;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    padding:20px;
+
+}
